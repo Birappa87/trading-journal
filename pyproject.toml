@@ -1,0 +1,22 @@
+[project]
+name = "traderlog"
+version = "1.0.0"
+description = "Professional Trading Journal & Insights Tracker"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.35.0",
+    "pandas>=2.0.0",
+    "plotly>=5.20.0",
+    "pillow>=10.0.0",
+]
+
+[project.scripts]
+traderlog = "traderlog.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["traderlog"]
